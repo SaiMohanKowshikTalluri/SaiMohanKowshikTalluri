@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there welcome to my profile👋
 
-<!--
-**SaiMohanKowshikTalluri/SaiMohanKowshikTalluri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured Projects
 
-Here are some ideas to get you started:
+### 📌 Swiggy Home Page Clone
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Code Link**: [Swiggy_Home_Page_Clone](https://github.com/saimohankowshiktalluri/Swiggy_Home_Page_Clone)
+* **Deployment Link**: [Live Demo](https://saimohankowshiktalluri.github.io/Swiggy_Home_Page_Clone/)
+
+---
+
+### 📌 Book My Show Home Page Clone
+
+* **Code Link**: [Book_My_Show_Home_Page_Clone](https://github.com/saimohankowshiktalluri/Book_My_Show_Home_Page_Clone)
+* **Deployment Link**: [Live Demo](https://saimohankowshiktalluri.github.io/Book_My_Show_Home_Page_Clone/)
+
+---
+
+### 📌 Zepto Home Page Clone
+
+* **Code Link**: [Zepto_Home_Page_Clone](https://github.com/saimohankowshiktalluri/Zepto_Home_Page_Clone)
+* **Deployment Link**: [Live Demo](https://saimohankowshiktalluri.github.io/Zepto_Home_Page_Clone/)
